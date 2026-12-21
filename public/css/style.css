@@ -1,0 +1,272 @@
+
+.product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.product-card {
+    width: 100%;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 15px;
+}
+
+/* Small Screen */
+@media screen and (max-width: 576px) {
+    .product-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .product-card {
+        width: 100%;
+    }
+}
+
+/* Small Screen - 1 Column */
+@media screen and (max-width: 576px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Large Screen - 4 Columns */
+@media screen and (min-width: 992px) {
+    .product-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 15px;
+}
+
+.product-info h3 {
+    margin-bottom: 8px;
+}
+
+.price {
+    font-weight: bold;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+/* =========================
+   MODERN PAGINATION
+========================= */
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px auto;
+    padding: 0 15px;
+}
+
+/* Pagination container */
+.pagination nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Information text */
+.pagination nav > div:first-child {
+    display: none;
+}
+
+/* Pagination buttons wrapper */
+.pagination nav > div:last-child > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* Buttons */
+.pagination a,
+.pagination span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    height: 40px;
+    padding: 0 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+/* Hover */
+.pagination a:hover {
+    background: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+    transform: translateY(-2px);
+}
+
+/* Active page */
+.pagination span[aria-current="page"] span {
+    background: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+}
+
+/* Disabled button */
+.pagination span[aria-disabled="true"] {
+    color: #cbd5e1;
+    background: #f8fafc;
+    cursor: not-allowed;
+}
+
+/* SVG icons */
+.pagination svg {
+    width: 16px;
+    height: 16px;
+}
+
+/* Mobile responsive */
+@media screen and (max-width: 576px) {
+    .pagination {
+        margin: 25px auto;
+    }
+
+    .pagination nav > div:last-child > div {
+        gap: 5px;
+    }
+
+    .pagination a,
+    .pagination span {
+        min-width: 34px;
+        height: 34px;
+        padding: 0 8px;
+        font-size: 12px;
+    }
+}
+/* Products Grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* Small Screen */
+@media screen and (max-width: 576px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Medium Screen */
+@media screen and (min-width: 577px) and (max-width: 991px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Large Screen */
+@media screen and (min-width: 992px) {
+    .product-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Product Card Box */
+.product-card {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+/* Product Image */
+.product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Product Information */
+.product-info {
+    padding: 15px;
+}
+
+.product-info h3 {
+    margin-bottom: 8px;
+}
+
+.price {
+    color: #2563eb;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* SMALL SCREEN */
+@media screen and (max-width: 576px) {
+    .product-card {
+        flex-direction: row;
+        min-height: 150px;
+    }
+
+    .product-image {
+        width: 40%;
+        height: auto;
+        min-height: 150px;
+    }
+
+    .product-info {
+        width: 60%;
+        padding: 12px;
+    }
+}
+
+/* MEDIUM / LARGE SCREEN */
+@media screen and (min-width: 577px) {
+    .product-card {
+        flex-direction: column;
+    }
+
+    .product-image {
+        width: 100%;
+        height: 200px;
+    }
+}
